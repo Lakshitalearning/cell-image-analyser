@@ -1,0 +1,7 @@
+__pycache__/
+*.zip
+data/
+images/
+*.json
+bio/
+.DS_Store
